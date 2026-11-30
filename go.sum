@@ -4,8 +4,8 @@ github.com/caerus-framework/caerus-framework v0.0.14 h1:/nhggDV1sYV0t5Z2AriEBuyS
 github.com/caerus-framework/caerus-framework v0.0.14/go.mod h1:i5ULoXGv8zRUJVrYJG9VBtgWBK4hZ8O31g9pk1s47qI=
 github.com/caerus-framework/caerus-framework-configuration v0.0.17 h1:E1KHB3MjTVzwIVwKItXTKUqY+Fy33Zs4XO3girw7adQ=
 github.com/caerus-framework/caerus-framework-configuration v0.0.17/go.mod h1:T5Q7Wuh1e95NvE/cRdUjXbAbYpadgpIP8AkabmlKABQ=
-github.com/caerus-framework/caerus-framework-http v0.0.16 h1:bhmjc3gLSmp6ToLt9TR+IHM6ejkgT1AFEazfOUPBmps=
-github.com/caerus-framework/caerus-framework-http v0.0.16/go.mod h1:qeX4C6bDUfuw9IQp5drXdjAosWlzzSttXDlmFeFx4yk=
+github.com/caerus-framework/caerus-framework-http v0.0.17 h1:1WwBrEWKivM/wmZjgekxzms26bgl+nDDOxXCiBzyLrc=
+github.com/caerus-framework/caerus-framework-http v0.0.17/go.mod h1:qeX4C6bDUfuw9IQp5drXdjAosWlzzSttXDlmFeFx4yk=
 github.com/caerus-framework/caerus-framework-logs v0.0.13 h1:zp07HFYhmrDqt6vhurJYwlNG1UnL2bAfriDd/kjOTh4=
 github.com/caerus-framework/caerus-framework-logs v0.0.13/go.mod h1:/mua7SyTMQHNQ4HgzwD7c7PLQAbOKXy4aP2CrTTc6qI=
 github.com/caerus-framework/caerus-framework-observability v0.0.14 h1:ge15lYSeyPuXTJ9bc75SeV/Ho0F8ovMUDDOvzxWy5YE=
