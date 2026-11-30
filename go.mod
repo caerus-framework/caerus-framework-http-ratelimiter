@@ -5,7 +5,7 @@ go 1.27.1
 require (
 	github.com/caerus-framework/caerus-framework v0.0.14
 	github.com/caerus-framework/caerus-framework-configuration v0.0.17
-	github.com/caerus-framework/caerus-framework-http v0.0.16
+	github.com/caerus-framework/caerus-framework-http v0.0.17
 	github.com/caerus-framework/caerus-framework-logs v0.0.13
 	github.com/caerus-framework/caerus-framework-observability v0.0.14
 	github.com/caerus-framework/caerus-framework-valkey v0.0.12
